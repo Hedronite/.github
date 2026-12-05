@@ -21,16 +21,17 @@ Hedronaut is five families of tools. Each family answers one question.
 
 | Application | Function |
 |---|---|
-| **[tetra-cli](https://github.com/Hedronite/tetra-cli)** | World command of the platform: one verb over Facet, HedronDB and h3s |
 | **[facet](https://github.com/Hedronite/facet)** | API client for humans and agents that keeps every run as queryable history |
-| **[hedrondb](https://github.com/Hedronite/hedrondb)** | Local-first intent store: reconciles what should be true with what is |
-| **[hedronetes-h3s](https://github.com/Hedronite/hedronetes-h3s)** | Agent-native orchestration node that runs beside K8s / k3s |
-| **[lapis-lattice](https://github.com/Hedronite/lapis-lattice)** | Markdown notes vault with search and RAG for agentic workflows |
+| **[hedronetes-h3s](https://github.com/Hedronite/hedronetes-h3s)** | Agent-native orchestration node that runs beside K8s / k3s. Rust, Podman Nix flakes, Postgres backend; MicroVMs in development |
+| **[lapis-lattice](https://github.com/Hedronite/lapis-lattice)** | TUI/GUI editor and notes vault with search and RAG for agentic workflows. Renders Phantom code graph |
 | **[phantom](https://github.com/Hedronite/phantom)** | Code-graph engine for Rust with a CLI and MCP server |
 | **[geode](https://github.com/Hedronite/geode)** | Encrypted file custody for humans and agents (GDE1 vaults) |
-| **[bezel](https://github.com/Hedronite/bezel)** | Harness-agnostic overlay: skills, the Jev policy gate, adapters |
+| **[bezel](https://github.com/Hedronite/bezel)** | Bridle overlay kit for native harnesses: skills, decision model policy gate, adapters |
+| **[pyra](https://github.com/Hedronite/pyra)** | Experimental ML Runtime. Rust, C, Lean, Gleam, Python |
+| **[tetra-cli](https://github.com/Hedronite/tetra-cli)** | World command of the platform: one verb over Facet, HedronDB and h3s |
+| **[hedrondb](https://github.com/Hedronite/hedrondb)** | Agentic intent store: reconciles what should be true with what is |
 
-## II. Vigil
+## II. Oculi
 
 *Is everything healthy?*
 
@@ -38,17 +39,18 @@ Hedronaut is five families of tools. Each family answers one question.
 |---|---|
 | **[simplex](https://github.com/Hedronite/simplex)** | Read-only mesh probe: host health as JSON and Prometheus metrics |
 | **[augur](https://github.com/Hedronite/augur)** | Classifies Alertmanager alerts into GREEN / YELLOW / RED verdicts |
-| **[vigil](https://github.com/Hedronite/vigil)** | Combines the verdicts into one summary for people, agents and Facet |
-| **[cubit](https://github.com/Hedronite/cubit)** | Exports Cargo disk usage on build hosts as Prometheus metrics |
-| **[scry](https://github.com/Hedronite/scry)** | Read-only readiness check for h3s and Kubernetes clusters |
+| **[vigil](https://github.com/Hedronite/vigil)** | Combines observability metrics and verdicts into one summary  |
+| **[cubit](https://github.com/Hedronite/cubit)** | Exports resource availability and usage on build hosts as Prometheus metrics |
+| **[scry](https://github.com/Hedronite/scry)** | Platform read-only and readiness check |
 
-## III. TOPS
+## III. POIRE-TOPS
 
 *Is the code fit to ship?* Testing and Optimization Protocol Suites, one per language.
 
 | Protocol | Covers |
 |---|---|
-| **[rust-tops](https://github.com/Hedronite/rust-tops)** | Rust, with `cargo tops` and a laws layer proven in Bend and rechecked in Lean |
+| **[poire-tops](https://github.com/Hedronite/poire-tops)** | Performant, Optimal, Idiomatic, Refined, and Elegant code enforced by means of Testing and Optimization Protocol Suites |
+| **[rust-tops](https://github.com/Hedronite/rust-tops)** | Rust |
 | **[go-tops](https://github.com/Hedronite/go-tops)** | Go |
 | **[nix-tops](https://github.com/Hedronite/nix-tops)** | Nix flakes, packages and modules |
 | **[web-tops](https://github.com/Hedronite/web-tops)** | TypeScript, HTML and CSS: correctness, accessibility and speed |
@@ -60,7 +62,7 @@ Hedronaut is five families of tools. Each family answers one question.
 | Surface | Function |
 |---|---|
 | **[luminosi-ts](https://github.com/Hedronite/luminosi-ts)** | Modular TypeScript visual library: icons, Three.js primitives, scenes, shaders |
-| **[pendant](https://github.com/Hedronite/pendant)** | Mobile thin client for herdr agent sessions, over Tailscale |
+| **[pendant](https://github.com/Hedronite/pendant)** | Cross-platform UI/UX for Rex and herdr sessions, over Tailscale |
 
 ## V. Academy
 
@@ -68,9 +70,9 @@ Hedronaut is five families of tools. Each family answers one question.
 
 | Resource | Purpose |
 |---|---|
-| **[hedrondojo](https://github.com/Hedronite/hedrondojo)** | Terminal student lab and DevOps workshop that pulls fullstack-lab for in-app training |
+| **[hedrondojo](https://github.com/Hedronite/hedrondojo)** | TUI student lab and DevOps workshop that pulls fullstack-lab for in-app training |
 | **[fullstack-lab](https://github.com/Hedronite/fullstack-lab)** | Fullstack practice lab (dev languages + DevSecOps) using published lessons |
 
 ---
 
-Install with `brew tap Hedronite/tap` ([homebrew-tap](https://github.com/Hedronite/homebrew-tap)). Reproducible Python environments start from [python-gate](https://github.com/Hedronite/python-gate).
+Install with `brew tap Hedronite/tap` ([homebrew-tap](https://github.com/Hedronite/homebrew-tap)). 

@@ -24,7 +24,7 @@ Hedronaut is five families of tools. Each family answers one question.
 | **[facet](https://github.com/Hedronite/facet)** | API client for humans and agents that keeps every run as queryable history |
 | **[hedronetes-h3s](https://github.com/Hedronite/hedronetes-h3s)** | Agent-native orchestration node that runs beside K8s / k3s. Rust, Podman Nix flakes, Postgres backend; MicroVMs in development |
 | **[lapis-lattice](https://github.com/Hedronite/lapis-lattice)** | TUI/GUI editor and notes vault with search and RAG for agentic workflows. Renders Phantom code graph |
-| **[phantom](https://github.com/Hedronite/phantom)** | Code-graph engine for Rust with a CLI and MCP server |
+| **[phantom](https://github.com/Hedronite/phantom)** | Code-graph engine for Rust, Go, TypeScript, Gleam, and C with a CLI and MCP server |
 | **[geode](https://github.com/Hedronite/geode)** | Encrypted file custody for humans and agents (GDE1 vaults) |
 | **[bezel](https://github.com/Hedronite/bezel)** | Bridle overlay kit for native harnesses: skills, decision model policy gate, adapters |
 | **[pyra](https://github.com/Hedronite/pyra)** | Experimental ML Runtime. Rust, C, Lean, Gleam, Python |

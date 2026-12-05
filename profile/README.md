@@ -54,6 +54,7 @@ Hedronaut is five families of tools. Each family answers one question.
 | **[go-tops](https://github.com/Hedronite/go-tops)** | Go |
 | **[nix-tops](https://github.com/Hedronite/nix-tops)** | Nix flakes, packages and modules |
 | **[web-tops](https://github.com/Hedronite/web-tops)** | TypeScript, HTML and CSS: correctness, accessibility and speed |
+**[carat](https://github.com/Hedronite/carat)** | C dialect and set of conventions optimized for ML. Write C with Rust-like guarantees |
 
 ## IV. Surfaces
 
